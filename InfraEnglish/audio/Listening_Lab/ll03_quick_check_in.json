@@ -1,0 +1,78 @@
+{
+ "track": "LL.03",
+ "file": "ll03_quick_check_in.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Hi Mateo, thanks for coming. How are you this week?",
+   "start": 0.5,
+   "end": 3.66
+  },
+  {
+   "speaker": "Mateo",
+   "text": "I am good, thanks. Busy, but good.",
+   "start": 4.56,
+   "end": 7.58
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Busy is okay if it is not too much. How is the new project?",
+   "start": 8.48,
+   "end": 13.45
+  },
+  {
+   "speaker": "Mateo",
+   "text": "It is going well. I finished the first part. Now I am on the second part.",
+   "start": 14.35,
+   "end": 20.85
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Nice work. Is anything difficult?",
+   "start": 21.75,
+   "end": 24.44
+  },
+  {
+   "speaker": "Mateo",
+   "text": "One thing. The documentation is old. Sometimes I am not sure what is correct.",
+   "start": 25.34,
+   "end": 33.0
+  },
+  {
+   "speaker": "Adrian",
+   "text": "That is a good point. Talk to Kai — he knows the old system well.",
+   "start": 33.9,
+   "end": 39.29
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Okay, I will ask Kai. Thank you.",
+   "start": 40.19,
+   "end": 43.3
+  },
+  {
+   "speaker": "Adrian",
+   "text": "And do you have enough time? I do not want you to work late every day.",
+   "start": 44.2,
+   "end": 48.71
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Most days are fine. Fridays are busy, but it is okay.",
+   "start": 49.61,
+   "end": 53.88
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Good. If Fridays get too busy, tell me. We can move something.",
+   "start": 54.78,
+   "end": 58.77
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Thank you, Adrian. I will.",
+   "start": 59.67,
+   "end": 61.72
+  }
+ ]
+}

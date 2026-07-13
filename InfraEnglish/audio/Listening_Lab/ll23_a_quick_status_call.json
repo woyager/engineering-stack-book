@@ -1,0 +1,78 @@
+{
+ "track": "LL.23",
+ "file": "ll23_a_quick_status_call.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Hi Priya, quick one before my client sync. Where are we on the slow-query ticket?",
+   "start": 0.5,
+   "end": 5.0
+  },
+  {
+   "speaker": "Priya",
+   "text": "Almost done. I found the cause yesterday — a missing index on the orders table.",
+   "start": 5.7,
+   "end": 13.04
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Okay, good. So what's left?",
+   "start": 13.74,
+   "end": 16.11
+  },
+  {
+   "speaker": "Priya",
+   "text": "I've added the index in staging and it's fast now. I just need to apply it in production.",
+   "start": 16.81,
+   "end": 24.06
+  },
+  {
+   "speaker": "Adrian",
+   "text": "When can you do that safely?",
+   "start": 24.76,
+   "end": 26.71
+  },
+  {
+   "speaker": "Priya",
+   "text": "Tonight, after traffic drops. Adding an index locks the table for a minute, so I don't want to do it at peak.",
+   "start": 27.41,
+   "end": 36.93
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Makes sense. So can I tell the client it's fixed by tomorrow morning?",
+   "start": 37.63,
+   "end": 42.04
+  },
+  {
+   "speaker": "Priya",
+   "text": "You can say «fix is ready and goes live tonight». I'd rather not promise a time we don't control.",
+   "start": 42.74,
+   "end": 51.98
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Fair. «Ready, live tonight, confirmed tomorrow.» And the risk?",
+   "start": 52.68,
+   "end": 58.39
+  },
+  {
+   "speaker": "Priya",
+   "text": "Low. If the index causes a problem, I drop it in seconds and we're back to where we are now.",
+   "start": 59.09,
+   "end": 67.4
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Perfect. Ping me when it's live. I'll update the client after your confirmation.",
+   "start": 68.1,
+   "end": 73.44
+  },
+  {
+   "speaker": "Priya",
+   "text": "Will do.",
+   "start": 74.14,
+   "end": 75.07
+  }
+ ]
+}

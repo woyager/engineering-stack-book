@@ -1,0 +1,78 @@
+{
+ "track": "LL.13",
+ "file": "ll13_board_update.mp3",
+ "lines": [
+  {
+   "speaker": "Helen",
+   "text": "Thanks. Three things this quarter: availability, the cost trend, and one investment ask. On availability, we closed at 99.95 percent, which is above our target of 99.9, so on the headline number we're in good shape.",
+   "start": 0.5,
+   "end": 16.48
+  },
+  {
+   "speaker": "Nadia",
+   "text": "The headline number is fine. What worries me is the infrastructure bill — it's up nineteen percent quarter on quarter. Is that growth, or is that waste?",
+   "start": 16.88,
+   "end": 26.63
+  },
+  {
+   "speaker": "Helen",
+   "text": "Fair question, and it's mostly growth. Roughly fourteen of those nineteen points track directly to transaction volume, which is up a similar amount. The remaining five points are what I'd call avoidable — over-provisioned capacity we kept as a safety margin.",
+   "start": 27.03,
+   "end": 43.56
+  },
+  {
+   "speaker": "Nadia",
+   "text": "So five points is money we could reclaim. What's stopping you?",
+   "start": 43.96,
+   "end": 48.05
+  },
+  {
+   "speaker": "Helen",
+   "text": "Nothing structural. Adrian's team has a rightsizing plan that recovers most of it over two quarters. The reason we haven't moved faster is that trimming capacity too aggressively is exactly how you turn a cost saving into an outage.",
+   "start": 48.45,
+   "end": 63.73
+  },
+  {
+   "speaker": "Adrian",
+   "text": "To put a number on it: we can safely take back about four of the five points without touching our failover headroom. The fifth point is the buffer that absorbs a regional failover, and I'd strongly advise against cutting that one.",
+   "start": 64.13,
+   "end": 78.06
+  },
+  {
+   "speaker": "Nadia",
+   "text": "Understood. I can defend four points of savings to the board. Keep the failover buffer.",
+   "start": 78.46,
+   "end": 83.98
+  },
+  {
+   "speaker": "Helen",
+   "text": "Good. That brings me to the ask. We want to invest in an automated capacity system — it sizes the fleet from real demand instead of from our guesses. It costs about two hundred thousand to build, and it pays back inside a year through exactly the waste Nadia just flagged.",
+   "start": 84.38,
+   "end": 102.4
+  },
+  {
+   "speaker": "Nadia",
+   "text": "A one-year payback I can approve. But I want the savings tracked as a line item, not buried. If it pays back, I want to see it pay back.",
+   "start": 102.8,
+   "end": 111.77
+  },
+  {
+   "speaker": "Helen",
+   "text": "Agreed — Adrian will report the reclaimed spend monthly. So the decision today: approve the two-hundred-thousand build, protect the failover buffer, and hold availability at or above 99.9.",
+   "start": 112.17,
+   "end": 126.61
+  },
+  {
+   "speaker": "Nadia",
+   "text": "Approved on those terms.",
+   "start": 127.01,
+   "end": 128.68
+  },
+  {
+   "speaker": "Helen",
+   "text": "Thank you. I'll send the written summary and the monthly tracking format by end of week.",
+   "start": 129.08,
+   "end": 133.77
+  }
+ ]
+}

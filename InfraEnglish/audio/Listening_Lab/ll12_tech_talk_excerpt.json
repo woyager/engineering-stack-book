@@ -1,0 +1,12 @@
+{
+ "track": "LL.12",
+ "file": "ll12_tech_talk_excerpt.mp3",
+ "lines": [
+  {
+   "speaker": "Speaker",
+   "text": "So, the story I want to tell you is about the day our traffic went up tenfold in under an hour. A partner ran a promotion we didn't know about, and suddenly we were serving ten times the load. Now, the interesting part isn't that we survived — it's why we survived, because it wasn't the thing we'd prepared for. We'd spent months tuning the database, adding read replicas, the usual. And the database held up fine. What nearly killed us was something boring: our autoscaling was configured to add servers slowly, one at a time, with a five-minute cooldown. At ten times the load, that's far too slow. We were adding capacity by the spoonful while demand arrived by the truckload. The fix, in the moment, was manual — an engineer simply overrode the autoscaler and doubled the fleet by hand. Ugly, but it worked. And here's the lesson, and it's not a technical one: we had tested that we could scale, but we had never tested how fast we could scale. Capacity and speed-to-capacity are two different numbers, and we'd only measured one of them. So after that day, we added a new drill: once a quarter, we simulate a sudden spike and time how long it takes to double our fleet automatically. If that number creeps up, it's a bug, and we fix it. The takeaway I'd leave you with: don't just test that your system scales — test how quickly it scales, because in a real spike, speed is the whole game.",
+   "start": 0.5,
+   "end": 105.22
+  }
+ ]
+}

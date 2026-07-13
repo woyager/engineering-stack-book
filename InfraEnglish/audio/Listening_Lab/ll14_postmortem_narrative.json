@@ -1,0 +1,30 @@
+{
+ "track": "LL.14",
+ "file": "ll14_postmortem_narrative.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Let's start with the narrative, then move to actions. Priya, read us the story.",
+   "start": 0.5,
+   "end": 5.1
+  },
+  {
+   "speaker": "Priya",
+   "text": "Right. At 09:14 a routine certificate rotation ran, as it does every ninety days. The rotation itself succeeded — the new certificate was valid and correctly installed. That's important, because for the first hour everyone assumed the certificate was the problem, and it wasn't. At 09:16, two minutes later, the authentication service began rejecting about a third of logins. The on-call engineer, reasonably, connected the two events and rolled the certificate back. That did nothing, because the certificate was never the cause — we lost an hour chasing it. The actual root cause was this: the new certificate had a slightly different subject field, and one downstream service — our session cache — was configured to pin the exact old subject string. When the string changed, the cache silently dropped every session it couldn't match. So logins failed not because the certificate was bad, but because a service three hops away was making an assumption nobody had documented. We found it at 10:31 when someone thought to check the cache logs, and the fix — updating the pin — took four minutes. Total impact: one hour seventeen minutes, roughly a third of logins degraded, no data loss.",
+   "start": 5.5,
+   "end": 104.09
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Thank you. Two things stand out to me: the wasted hour on the wrong hypothesis, and the undocumented assumption in the cache. Let's turn both into actions.",
+   "start": 104.49,
+   "end": 115.5
+  },
+  {
+   "speaker": "Priya",
+   "text": "Agreed. And I'd add a third: the certificate rotation and the cache config are owned by different teams who never knew about each other's coupling.",
+   "start": 115.9,
+   "end": 127.6
+  }
+ ]
+}

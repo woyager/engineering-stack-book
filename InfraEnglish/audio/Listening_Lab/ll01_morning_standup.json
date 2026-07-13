@@ -1,0 +1,72 @@
+{
+ "track": "LL.01",
+ "file": "ll01_morning_standup.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Good morning, everyone. Let's keep it short. Priya, you start.",
+   "start": 0.5,
+   "end": 4.77
+  },
+  {
+   "speaker": "Priya",
+   "text": "Sure. Yesterday I fixed the login bug. Today I am testing the new alert. No blockers.",
+   "start": 5.67,
+   "end": 14.31
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Great. Kai?",
+   "start": 15.21,
+   "end": 17.49
+  },
+  {
+   "speaker": "Kai",
+   "text": "Yesterday I updated the servers. Today I am writing the report for the update. I need help from Mateo.",
+   "start": 18.39,
+   "end": 27.58
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Okay. Mateo, can you help Kai today?",
+   "start": 28.48,
+   "end": 31.69
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Yes, after lunch. This morning I am on the customer call. Then I am free.",
+   "start": 32.59,
+   "end": 37.65
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Good. Kai, you and Mateo talk after lunch. Anything else?",
+   "start": 38.55,
+   "end": 43.89
+  },
+  {
+   "speaker": "Priya",
+   "text": "One small thing. The test server is slow today. It is not a big problem, but it is slow.",
+   "start": 44.79,
+   "end": 54.4
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Thanks, Priya. Kai, please look at the test server this afternoon too.",
+   "start": 55.3,
+   "end": 60.69
+  },
+  {
+   "speaker": "Kai",
+   "text": "Okay, I will look at it after the report.",
+   "start": 61.59,
+   "end": 65.4
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Perfect. That's all. Have a good day, team.",
+   "start": 66.3,
+   "end": 69.22
+  }
+ ]
+}

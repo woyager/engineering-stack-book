@@ -1,0 +1,12 @@
+{
+ "track": "LL.20",
+ "file": "ll20_keynote_excerpt.mp3",
+ "lines": [
+  {
+   "speaker": "Speaker",
+   "text": "We talk about complexity as if it were weather — as if it simply arrives, and our job is to endure it. I want to challenge that, because it lets us off the hook far too easily. Complexity is not weather. It is sediment. Every system you have ever cursed for being too complicated got that way one reasonable decision at a time. Nobody sat down and designed the mess. Somebody added a cache to solve a real latency problem. Somebody added a queue to absorb a real spike. Somebody special-cased one important customer. Each of those was defensible on the day. And the sum of a thousand defensible days is a system no single person can hold in their head. Here is the uncomfortable part: because every step was rational, there is never a moment when complexity feels like a decision. It feels like circumstance. And that is precisely the trap — the most expensive choices we make are the ones we don't experience as choices at all. So what do I actually want from you? Not a crusade against complexity; some of it is the honest price of solving hard problems. What I want is that you make the cost visible. When you add the cache, the queue, the special case — write down what it buys and what it will cost to carry, forever. Make the invisible decision a visible one. Because the teams that stay fast over a decade are not the ones who avoided complexity — that's impossible. They're the ones who refused to let it accumulate silently. Complexity you chose on purpose, you can manage. Complexity that arrived while you weren't looking will eventually manage you. Choose it, or it chooses you. That is the whole of it.",
+   "start": 0.5,
+   "end": 128.3
+  }
+ ]
+}

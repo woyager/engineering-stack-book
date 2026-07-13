@@ -1,0 +1,90 @@
+{
+ "track": "LL.10",
+ "file": "ll10_war_room_call.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Okay, this is a Sev-1. I'm incident commander. One person talks at a time. Priya, current status?",
+   "start": 0.5,
+   "end": 7.56
+  },
+  {
+   "speaker": "Priya",
+   "text": "Checkout is fully down in all regions. It started at 14:02, right after the database failover.",
+   "start": 8.06,
+   "end": 16.88
+  },
+  {
+   "speaker": "Adrian",
+   "text": "So the failover is our prime suspect. Kai, is the new database primary healthy?",
+   "start": 17.38,
+   "end": 22.26
+  },
+  {
+   "speaker": "Kai",
+   "text": "The primary is up, but it's rejecting connections from the checkout service. Looks like a stale connection pool.",
+   "start": 22.76,
+   "end": 31.4
+  },
+  {
+   "speaker": "Adrian",
+   "text": "How long to recycle the connection pool?",
+   "start": 31.9,
+   "end": 34.17
+  },
+  {
+   "speaker": "Kai",
+   "text": "Two minutes if I restart the checkout service. But it'll drop any in-flight requests when it goes.",
+   "start": 34.67,
+   "end": 41.73
+  },
+  {
+   "speaker": "Sofia",
+   "text": "We're already at zero checkout, so there are no in-flight requests to lose. Do it.",
+   "start": 42.23,
+   "end": 47.06
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Agreed. Kai, restart the checkout service now. Priya, watch the error rate the second it comes back.",
+   "start": 47.56,
+   "end": 53.88
+  },
+  {
+   "speaker": "Kai",
+   "text": "Restarting now. Give it ninety seconds.",
+   "start": 54.38,
+   "end": 58.23
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Sofia, draft a customer message: «checkout temporarily unavailable, fix in progress» — don't send until I say.",
+   "start": 58.73,
+   "end": 67.09
+  },
+  {
+   "speaker": "Priya",
+   "text": "Checkout is coming back. Error rate dropping — five percent, two percent... it's clearing.",
+   "start": 67.59,
+   "end": 75.11
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Good. Kai, confirm the connection pool is healthy. Priya, keep watching for ten minutes before we stand down.",
+   "start": 75.61,
+   "end": 82.86
+  },
+  {
+   "speaker": "Kai",
+   "text": "Pool's healthy, connections stable. That was the connection pool, not the database itself.",
+   "start": 83.36,
+   "end": 90.6
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Understood. Sofia, send the message with a «resolved» line. We stand down in ten if it holds.",
+   "start": 91.1,
+   "end": 97.51
+  }
+ ]
+}

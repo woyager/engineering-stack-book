@@ -1,0 +1,66 @@
+{
+ "track": "LL.17",
+ "file": "ll17_strategy_meeting.mp3",
+ "lines": [
+  {
+   "speaker": "Helen",
+   "text": "Let's frame this properly. Build versus buy for the data platform isn't really a cost question — both roads cost roughly the same over three years once you count our own engineers' time. It's a question of what we want to be world-class at.",
+   "start": 0.5,
+   "end": 16.43
+  },
+  {
+   "speaker": "Victor",
+   "text": "From product, I'll be blunt: I don't want us to be world-class at running a data platform. I want us world-class at what sits on top of it. Every quarter we spend building plumbing is a quarter we're not differentiating.",
+   "start": 16.78,
+   "end": 29.64
+  },
+  {
+   "speaker": "Nadia",
+   "text": "That's the argument for buy, and financially I lean that way — a vendor turns a large, uncertain capital build into a predictable operating cost. But there's a line in the vendor contract I don't love: their pricing scales with data volume, and our data volume is the one thing we know will explode.",
+   "start": 29.99,
+   "end": 48.43
+  },
+  {
+   "speaker": "Helen",
+   "text": "Which is the real risk with buy. We'd be handing our fastest-growing cost driver to a third party whose incentive is for that cost to grow. Build keeps the cost curve under our control, but it ties up senior engineers we can't easily spare.",
+   "start": 48.78,
+   "end": 64.2
+  },
+  {
+   "speaker": "Victor",
+   "text": "So the honest trade is: buy gives us speed and focus now, at the price of a cost we don't control later. Build gives us control later, at the price of focus and speed we badly need now.",
+   "start": 64.55,
+   "end": 75.97
+  },
+  {
+   "speaker": "Nadia",
+   "text": "Put that way, I'd reframe the decision. It's not build-or-buy forever — it's what we can afford to defer. Right now, speed matters more than the cost curve, because if the product doesn't win, the data volume never materialises and the whole argument is moot.",
+   "start": 76.32,
+   "end": 92.02
+  },
+  {
+   "speaker": "Helen",
+   "text": "That's the insight. We buy now, deliberately, and we negotiate one thing hard: an exit clause and a data-export guarantee, so that when volume makes build worthwhile, we can actually leave. We're not buying a platform; we're buying time — with a way out.",
+   "start": 92.37,
+   "end": 110.67
+  },
+  {
+   "speaker": "Victor",
+   "text": "I can support that. Buy for focus, but treat it as reversible, not permanent.",
+   "start": 111.02,
+   "end": 117.05
+  },
+  {
+   "speaker": "Nadia",
+   "text": "Then my condition is the contract. I'll approve buy only if legal secures a hard volume-price cap and a clean exit. Without those, we're not buying time, we're buying a trap.",
+   "start": 117.4,
+   "end": 128.46
+  },
+  {
+   "speaker": "Helen",
+   "text": "Agreed. So the decision: buy now for speed, with a negotiated price cap and exit guarantee, and we revisit build the moment data volume crosses the point where control beats focus. I'll own the technical criteria for that trigger.",
+   "start": 128.81,
+   "end": 143.99
+  }
+ ]
+}

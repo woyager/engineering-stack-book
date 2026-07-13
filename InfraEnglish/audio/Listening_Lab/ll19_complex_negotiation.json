@@ -1,0 +1,66 @@
+{
+ "track": "LL.19",
+ "file": "ll19_complex_negotiation.mp3",
+ "lines": [
+  {
+   "speaker": "Omar",
+   "text": "Let me be direct. That outage cost us a launch window. I need a contractual guarantee it won't happen again — five-nines availability, and real penalties if you miss.",
+   "start": 0.5,
+   "end": 12.39
+  },
+  {
+   "speaker": "Adrian",
+   "text": "I understand the anger, and I'm not going to talk you out of it. But let me separate two things: what you actually need, and the specific mechanism you've reached for. You need confidence that a launch window is safe. Five-nines-with-penalties is one way to ask for that — but it's not the only way, and honestly it's not the one that best protects you.",
+   "start": 12.74,
+   "end": 34.52
+  },
+  {
+   "speaker": "Omar",
+   "text": "Explain that. From where I sit, a penalty is the only thing that makes a vendor take it seriously.",
+   "start": 34.87,
+   "end": 42.76
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Here's the problem with a five-nines penalty clause. To sign it honestly, I'd have to price the risk into your contract — you'd pay more every month for a guarantee that, in the one moment you care about, pays you a service credit, not a successful launch. A penalty compensates you for failure; it doesn't prevent it. What actually protects your launch is different.",
+   "start": 43.11,
+   "end": 64.75
+  },
+  {
+   "speaker": "Omar",
+   "text": "Go on. I'm listening, but I'm not conceding the penalty yet.",
+   "start": 65.1,
+   "end": 71.37
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Fair. So here's what I can offer that's worth more than a credit. One: for any launch window you flag, we run a dedicated readiness review and put a named engineer on standby for that window — your launch, our senior person, watching live. Two: a shared runbook and a direct escalation line that bypasses the queue. Three: on availability, I'll commit to a real, honest number — four-nines on the critical path, which we can actually hold — with transparent monthly reporting, rather than a five-nines figure we'd both know is theatre.",
+   "start": 71.72,
+   "end": 108.83
+  },
+  {
+   "speaker": "Omar",
+   "text": "And the penalty?",
+   "start": 109.18,
+   "end": 111.04
+  },
+  {
+   "speaker": "Adrian",
+   "text": "I'll accept penalties — but tied to the thing that actually matters to you: if we miss the four-nines critical-path number in any month, service credits scale with the miss. Meaningful, but honest. What I won't sign is a five-nines number I know we'd breach, because a guarantee we can't keep is worth nothing to you the day it counts.",
+   "start": 111.39,
+   "end": 131.73
+  },
+  {
+   "speaker": "Omar",
+   "text": "That's… more persuasive than I expected. The launch standby and the escalation line are actually what I wanted; the five-nines was me reaching for leverage. Give me the four-nines commitment with scaling credits and the launch protections in writing, and I think we have a deal.",
+   "start": 132.08,
+   "end": 152.42
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Done. I'll send the amended terms today: four-nines critical-path with scaling credits, per-launch readiness review and named standby, and a bypass escalation line. And I'd rather earn the renewal than be held to a number that lets us both pretend.",
+   "start": 152.77,
+   "end": 169.81
+  }
+ ]
+}

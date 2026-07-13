@@ -1,0 +1,72 @@
+{
+ "track": "LL.24",
+ "file": "ll24_a_short_handover.mp3",
+ "lines": [
+  {
+   "speaker": "Kai",
+   "text": "Okay Mateo, handing over on-call to you. Mostly quiet today, but two things to know.",
+   "start": 0.5,
+   "end": 8.49
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Go ahead, I'm ready.",
+   "start": 9.19,
+   "end": 11.56
+  },
+  {
+   "speaker": "Kai",
+   "text": "First, the payments team did a release at four. It looks fine, but keep half an eye on the error graph tonight.",
+   "start": 12.26,
+   "end": 20.99
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Got it. Watch payments after the release. Anything specific?",
+   "start": 21.69,
+   "end": 27.17
+  },
+  {
+   "speaker": "Kai",
+   "text": "If error rates go above two percent, page the payments on-call — don't try to fix it yourself, it's their change.",
+   "start": 27.87,
+   "end": 37.9
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Understood. Page payments, don't touch it. And the second thing?",
+   "start": 38.6,
+   "end": 43.89
+  },
+  {
+   "speaker": "Kai",
+   "text": "The backup job runs at midnight. It failed once last week, so if it fails again, there's a runbook — link is in the channel.",
+   "start": 44.59,
+   "end": 55.51
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Okay. Backup at midnight, runbook in the channel if it fails. Anything on fire right now?",
+   "start": 56.21,
+   "end": 65.08
+  },
+  {
+   "speaker": "Kai",
+   "text": "No, nothing active. Both are just «watch», not «act». You should have a quiet night.",
+   "start": 65.78,
+   "end": 74.09
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Great. I've got it from here. Enjoy your evening.",
+   "start": 74.79,
+   "end": 79.01
+  },
+  {
+   "speaker": "Kai",
+   "text": "Thanks. Call me only if it's a real Sev-1.",
+   "start": 79.71,
+   "end": 83.52
+  }
+ ]
+}

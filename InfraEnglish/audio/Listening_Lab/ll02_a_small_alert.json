@@ -1,0 +1,78 @@
+{
+ "track": "LL.02",
+ "file": "ll02_a_small_alert.mp3",
+ "lines": [
+  {
+   "speaker": "Sam",
+   "text": "Priya, we have an alert. The website is slow. Did you see it?",
+   "start": 0.5,
+   "end": 5.42
+  },
+  {
+   "speaker": "Priya",
+   "text": "Yes, I see it now. When did it start?",
+   "start": 6.32,
+   "end": 10.83
+  },
+  {
+   "speaker": "Sam",
+   "text": "About ten minutes ago. Some users in Europe. Not everyone.",
+   "start": 11.73,
+   "end": 16.74
+  },
+  {
+   "speaker": "Priya",
+   "text": "Okay. Is it down, or only slow?",
+   "start": 17.64,
+   "end": 21.82
+  },
+  {
+   "speaker": "Sam",
+   "text": "Only slow. It works, but it is slow.",
+   "start": 22.72,
+   "end": 26.34
+  },
+  {
+   "speaker": "Priya",
+   "text": "Good, that is better. Let me look at the graph. One moment.",
+   "start": 27.24,
+   "end": 33.65
+  },
+  {
+   "speaker": "Sam",
+   "text": "Sure.",
+   "start": 34.55,
+   "end": 35.11
+  },
+  {
+   "speaker": "Priya",
+   "text": "I see it. One server has too much traffic. I will move some traffic to another server.",
+   "start": 36.01,
+   "end": 43.72
+  },
+  {
+   "speaker": "Sam",
+   "text": "Okay. Do you need help?",
+   "start": 44.62,
+   "end": 46.94
+  },
+  {
+   "speaker": "Priya",
+   "text": "No, thank you. It is a small change. Give me five minutes.",
+   "start": 47.84,
+   "end": 53.18
+  },
+  {
+   "speaker": "Sam",
+   "text": "Great. I will tell the team it is only slow, not down.",
+   "start": 54.08,
+   "end": 58.26
+  },
+  {
+   "speaker": "Priya",
+   "text": "Yes, please. And I will write a short note after, so we remember.",
+   "start": 59.16,
+   "end": 64.97
+  }
+ ]
+}

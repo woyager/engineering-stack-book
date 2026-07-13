@@ -1,0 +1,84 @@
+{
+ "track": "LL.07",
+ "file": "ll07_feedback_in_a_1_1.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Mateo, I want to give you some feedback — mostly good, and one thing to work on. Okay?",
+   "start": 0.5,
+   "end": 6.07
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Sure, go ahead.",
+   "start": 6.77,
+   "end": 8.44
+  },
+  {
+   "speaker": "Adrian",
+   "text": "The good part: your code quality this quarter has been excellent. Reviews are clean, tests are solid.",
+   "start": 9.14,
+   "end": 16.76
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Thanks, I've been trying to be careful.",
+   "start": 17.46,
+   "end": 20.48
+  },
+  {
+   "speaker": "Adrian",
+   "text": "It shows. People trust your changes, and that's a big deal. Now the thing to improve.",
+   "start": 21.18,
+   "end": 27.26
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Okay.",
+   "start": 27.96,
+   "end": 29.08
+  },
+  {
+   "speaker": "Adrian",
+   "text": "When you hit a blocker, you tend to sit with it for a day or two before asking for help.",
+   "start": 29.78,
+   "end": 34.89
+  },
+  {
+   "speaker": "Mateo",
+   "text": "That's true. I don't want to bother people with small things.",
+   "start": 35.59,
+   "end": 42.09
+  },
+  {
+   "speaker": "Adrian",
+   "text": "I understand, but a two-day blocker isn't a small thing — it costs the team more than a quick question would.",
+   "start": 42.79,
+   "end": 51.05
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Fair. I hadn't thought of it as costing the team.",
+   "start": 51.75,
+   "end": 56.58
+  },
+  {
+   "speaker": "Adrian",
+   "text": "So my ask is simple: if you're stuck for more than an hour, ask. No one will think less of you.",
+   "start": 57.28,
+   "end": 64.57
+  },
+  {
+   "speaker": "Mateo",
+   "text": "Got it. One hour, then I ask. I can do that.",
+   "start": 65.27,
+   "end": 70.8
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Great. And to be clear — this is a small tweak on a strong quarter. You're doing really well.",
+   "start": 71.5,
+   "end": 77.82
+  }
+ ]
+}

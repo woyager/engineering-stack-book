@@ -1,0 +1,66 @@
+{
+ "track": "LL.18",
+ "file": "ll18_crisis_briefing.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "I'll give you what we know, what we don't, and what the clock demands — in that order, and I'll be careful about which is which. What we know: at 02:40 an internal alert flagged an unusual export from the analytics store. It was real, it completed, and roughly forty thousand records left our perimeter. That much is confirmed.",
+   "start": 0.5,
+   "end": 21.68
+  },
+  {
+   "speaker": "Helen",
+   "text": "Forty thousand records of what? That's the question the board will ask first.",
+   "start": 22.03,
+   "end": 26.95
+  },
+  {
+   "speaker": "Adrian",
+   "text": "And here's the honest answer: we don't yet know the exact field-level content. The export hit an analytics table, which is mostly derived and pseudonymised data — but «mostly» is not «certainly», and I won't tell you it's harmless until forensics confirms it. Treating it as potentially containing personal data is the only defensible assumption right now.",
+   "start": 27.3,
+   "end": 48.8
+  },
+  {
+   "speaker": "Victor",
+   "text": "So we plan for the worse case while we confirm the real one. What does the clock demand?",
+   "start": 49.15,
+   "end": 54.4
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Two clocks. The regulator: if personal data is involved, we have seventy-two hours from the point of awareness — which started at 02:40 — to notify. That deadline runs whether or not forensics is finished, so we prepare the notification now and decide later whether to send it. The second clock is the attacker: the export path is already closed, but if credentials were compromised, we rotate everything, and that's in progress as we speak.",
+   "start": 54.75,
+   "end": 82.98
+  },
+  {
+   "speaker": "Helen",
+   "text": "I want the split crisp for the board: what's fact, what's precaution.",
+   "start": 83.33,
+   "end": 88.4
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Fact: an export happened, forty thousand records, path now closed, credential rotation underway. Precaution, not fact: that the data is sensitive, that credentials were the vector, and that there's a second actor. We are acting as if all three are true, but I am not asserting any of them as established.",
+   "start": 88.75,
+   "end": 109.88
+  },
+  {
+   "speaker": "Victor",
+   "text": "That distinction is exactly what keeps us honest with the regulator and the customers. Overstate it and we cry wolf; understate it and we're negligent.",
+   "start": 110.23,
+   "end": 120.95
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Precisely. So my recommendation: assume notifiable, prepare the seventy-two-hour filing in parallel with forensics, complete credential rotation within the hour, and reconvene in three hours when the field-level analysis lands. I'll flag immediately if anything moves a precaution into the fact column.",
+   "start": 121.3,
+   "end": 139.65
+  },
+  {
+   "speaker": "Helen",
+   "text": "Approved. Run both clocks. I'll brief the board with your fact-versus-precaution split, word for word.",
+   "start": 140.0,
+   "end": 146.64
+  }
+ ]
+}

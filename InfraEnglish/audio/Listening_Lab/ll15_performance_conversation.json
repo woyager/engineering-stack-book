@@ -1,0 +1,60 @@
+{
+ "track": "LL.15",
+ "file": "ll15_performance_conversation.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Kai, you asked me directly about staff, so I'll be direct back. Your technical work is already at staff level — nobody on the team doubts that. But promotion isn't about the work being good enough. It's about a specific thing you're not yet doing.",
+   "start": 0.5,
+   "end": 16.48
+  },
+  {
+   "speaker": "Kai",
+   "text": "Okay. I'd rather hear it straight than guess.",
+   "start": 16.88,
+   "end": 21.33
+  },
+  {
+   "speaker": "Adrian",
+   "text": "The thing that's missing is impact beyond your own keyboard. At the staff level, we measure whether your work makes other engineers better — designs others build on, problems you prevent for people who never even meet you. Right now, your impact is enormous but it's mostly individual.",
+   "start": 21.73,
+   "end": 39.24
+  },
+  {
+   "speaker": "Kai",
+   "text": "So it's not that I need to code more. It's that I need to code less and… multiply?",
+   "start": 39.64,
+   "end": 46.56
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Exactly that. And I know it feels unnatural, because the thing that got you here — heads-down, solve-it-yourself excellence — is not the thing that gets you to the next level. That's the hard part, and it trips up most strong engineers.",
+   "start": 46.96,
+   "end": 62.33
+  },
+  {
+   "speaker": "Kai",
+   "text": "Can you give me something concrete? «Have more impact» is hard to act on.",
+   "start": 62.73,
+   "end": 68.31
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Fair. Three concrete things over the next two quarters. One: the canary enforcement you built — write it up as a pattern other teams can adopt, don't just ship it. Two: mentor Mateo through the migration; his growth becomes part of your record. Three: in design reviews, stop giving the answer — ask the question that gets the room to the answer. That's the shift.",
+   "start": 68.71,
+   "end": 94.34
+  },
+  {
+   "speaker": "Kai",
+   "text": "That's clearer. The third one is going to be the hardest for me.",
+   "start": 94.74,
+   "end": 99.62
+  },
+  {
+   "speaker": "Adrian",
+   "text": "It is, and I'll tell you honestly — I'll be watching that one most. Let's check in every month, and I'll give you real examples, good and bad, as they happen. I want this to work; I'm not managing you out, I'm trying to get you there.",
+   "start": 100.02,
+   "end": 115.2
+  }
+ ]
+}

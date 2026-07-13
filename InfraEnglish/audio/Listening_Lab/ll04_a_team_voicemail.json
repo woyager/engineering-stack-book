@@ -1,0 +1,12 @@
+{
+ "track": "LL.04",
+ "file": "ll04_a_team_voicemail.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Hi team, this is Adrian. I have a short message about today, so please listen to the end. First, the big planning meeting is not at ten o'clock today. We are moving it to two o'clock this afternoon. The room is the same, room four. The reason is simple: Sofia from product is on a customer call this morning, and we really want her in the meeting. So, two o'clock, room four. Second, before the meeting, please read the short plan I sent by email last night. It is one page only. If you did not get the email, tell Priya and she will send it again. And third, a small thing: the coffee machine on floor two is broken, so use the one on floor three today. That is all. See you at two. Thanks, everyone.",
+   "start": 0.5,
+   "end": 52.47
+  }
+ ]
+}

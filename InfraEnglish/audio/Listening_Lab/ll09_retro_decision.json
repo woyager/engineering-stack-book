@@ -1,0 +1,78 @@
+{
+ "track": "LL.09",
+ "file": "ll09_retro_decision.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Let's keep this blameless. We're here to fix the system, not to find someone to point at. Priya, walk us through it.",
+   "start": 0.5,
+   "end": 6.63
+  },
+  {
+   "speaker": "Priya",
+   "text": "Sure. The trigger was a config change that went straight to production with no staged rollout. But that's the symptom, not the cause.",
+   "start": 7.13,
+   "end": 18.46
+  },
+  {
+   "speaker": "Kai",
+   "text": "Right — the real issue is that our pipeline allowed a config change to skip the canary step entirely. It shouldn't be possible.",
+   "start": 18.96,
+   "end": 28.95
+  },
+  {
+   "speaker": "Sofia",
+   "text": "So it wasn't really about who pushed the change. Anyone could have hit that gap.",
+   "start": 29.45,
+   "end": 34.6
+  },
+  {
+   "speaker": "Priya",
+   "text": "Exactly. If we'd had a mandatory canary, the change would have failed on ten percent of traffic, not a hundred.",
+   "start": 35.1,
+   "end": 44.67
+  },
+  {
+   "speaker": "Adrian",
+   "text": "That's the insight I want us to act on. So the question is: do we make the canary step mandatory, even if it slows some deploys?",
+   "start": 45.17,
+   "end": 53.57
+  },
+  {
+   "speaker": "Kai",
+   "text": "It adds maybe fifteen minutes to a deploy. For the payment path, that's cheap insurance.",
+   "start": 54.07,
+   "end": 61.09
+  },
+  {
+   "speaker": "Sofia",
+   "text": "Product can live with fifteen minutes. What we can't live with is another hundred-percent outage.",
+   "start": 61.59,
+   "end": 66.69
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Agreed. Then the decision is: canary becomes mandatory on any change that touches the payment path, no exceptions.",
+   "start": 67.19,
+   "end": 74.76
+  },
+  {
+   "speaker": "Priya",
+   "text": "And it's enforced in the pipeline, not by policy. If someone tries to skip it, the deploy is blocked.",
+   "start": 75.26,
+   "end": 83.81
+  },
+  {
+   "speaker": "Kai",
+   "text": "I can build that this sprint. Enforced, not optional.",
+   "start": 84.31,
+   "end": 89.23
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Good. Owner is Kai, done by end of sprint. Priya, you verify it on a test change before we call it closed.",
+   "start": 89.73,
+   "end": 96.0
+  }
+ ]
+}

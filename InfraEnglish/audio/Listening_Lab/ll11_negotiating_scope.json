@@ -1,0 +1,78 @@
+{
+ "track": "LL.11",
+ "file": "ll11_negotiating_scope.mp3",
+ "lines": [
+  {
+   "speaker": "Sofia",
+   "text": "Adrian, I need the saved-cards feature in this quarter. The client is asking for it directly.",
+   "start": 0.5,
+   "end": 6.03
+  },
+  {
+   "speaker": "Adrian",
+   "text": "I hear you. But the quarter's already full — the migration and the payments work are locked in.",
+   "start": 6.53,
+   "end": 12.66
+  },
+  {
+   "speaker": "Sofia",
+   "text": "Can't we just add it on top? The team's strong.",
+   "start": 13.16,
+   "end": 17.2
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Strong, but not infinite. If I add saved-cards on top, either the migration slips or reliability work gets cut. I won't cut reliability.",
+   "start": 17.7,
+   "end": 26.85
+  },
+  {
+   "speaker": "Sofia",
+   "text": "So what are you actually saying — it's impossible?",
+   "start": 27.35,
+   "end": 31.57
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Not impossible. It's a trade. Tell me what we can drop or move, and I'll fit it in.",
+   "start": 32.07,
+   "end": 37.69
+  },
+  {
+   "speaker": "Sofia",
+   "text": "The reporting dashboard was this quarter. It's nice-to-have. Could that move to next quarter?",
+   "start": 38.19,
+   "end": 44.41
+  },
+  {
+   "speaker": "Adrian",
+   "text": "That works. Dashboard out, saved-cards in — roughly the same size. The deadline holds, and reliability stays untouched.",
+   "start": 44.91,
+   "end": 53.5
+  },
+  {
+   "speaker": "Sofia",
+   "text": "Deal. But I need saved-cards fully live before the client's board meeting on the twentieth.",
+   "start": 54.0,
+   "end": 60.09
+  },
+  {
+   "speaker": "Adrian",
+   "text": "The twentieth is doable if we start now. But that date is firm — if the migration overruns, saved-cards is the thing that slips, not reliability.",
+   "start": 60.59,
+   "end": 70.71
+  },
+  {
+   "speaker": "Sofia",
+   "text": "Understood. I'll tell the client the dashboard moves, and I'll get you the saved-cards spec by Friday.",
+   "start": 71.21,
+   "end": 77.9
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Perfect. Spec by Friday, dashboard deferred, saved-cards live by the twentieth. Let's write that down.",
+   "start": 78.4,
+   "end": 84.99
+  }
+ ]
+}

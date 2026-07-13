@@ -1,0 +1,12 @@
+{
+ "track": "LL.08",
+ "file": "ll08_what_on_call_really_is.mp3",
+ "lines": [
+  {
+   "speaker": "Host",
+   "text": "Welcome back. Today, let's talk about on-call — because a lot of new engineers worry about it, and honestly, some of that worry is misplaced. So what is on-call? It means that for a set period — usually a week — you are the person who responds if something breaks in production. Your phone can ring at night. That part is real, and I won't pretend it isn't. But here's the thing people get wrong: on-call is not about being a hero who fixes everything alone at three in the morning. A good on-call rotation is the opposite. If you get paged, your first job is not to fix — it's to assess. How bad is it? Is it degraded or is it down? Then you decide: can I handle this, or do I escalate? Escalating is not failure. The best on-call engineers I know escalate early and often. Second myth: that you should never sleep during your week. Wrong. If the systems are healthy, you sleep. On-call is a responsibility, not a punishment. And if your rotation pages you every single night, that's not normal — that's a signal the system needs fixing, and you should raise it. So my advice to new engineers: learn the runbooks, know who to escalate to, and remember that asking for help at 3 a.m. is exactly what the rotation is designed for. That's it for today.",
+   "start": 0.5,
+   "end": 86.69
+  }
+ ]
+}

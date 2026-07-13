@@ -1,0 +1,12 @@
+{
+ "track": "LL.16",
+ "file": "ll16_analytical_podcast.mp3",
+ "lines": [
+  {
+   "speaker": "Host",
+   "text": "Here's a claim that annoys a lot of engineers: for most companies, chasing more nines of availability is a mistake. Let me defend that. We treat reliability as if more is always better — three nines, four nines, five. But every extra nine isn't a small step, it's roughly a tenfold jump in cost and complexity. Going from 99.9 to 99.99 percent means cutting your allowed downtime from about nine hours a year to under one. That's not a tuning exercise; that's redundant everything, multi-region failover, and a permanent tax on every change your teams ship. So the real question was never «how reliable can we be?» — it's «how reliable do we need to be, and what does the next nine actually buy?» And here's where it gets interesting, because the answer is almost never uniform across a product. Your checkout flow and your marketing blog do not deserve the same number of nines. Spending five-nines money to keep a settings page up is a category error — you're buying reliability nobody will ever notice, with money that could have shipped features customers would notice. The mature move is to set different targets for different surfaces: your payment path gets the expensive nines, your low-stakes pages get cheaper ones, and you spend the difference where it's actually visible. So the takeaway isn't «reliability doesn't matter» — of course it does. It's that reliability is a budget, not a virtue. Spend it deliberately, on the surfaces where an outage genuinely costs you, and stop paying five-nines prices for three-nines problems.",
+   "start": 0.5,
+   "end": 96.4
+  }
+ ]
+}

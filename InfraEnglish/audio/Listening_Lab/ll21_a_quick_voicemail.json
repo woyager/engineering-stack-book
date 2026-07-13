@@ -1,0 +1,12 @@
+{
+ "track": "LL.21",
+ "file": "ll21_a_quick_voicemail.mp3",
+ "lines": [
+  {
+   "speaker": "Priya",
+   "text": "Hi, it's Priya. Just a quick message. My train is a little late, so I will be in at about ten, not nine. Nothing is broken, so please don't worry. But there is one thing. At nine o'clock the backup report is ready, and someone needs to check it. Can you look at it for me? It is easy — open the report, and if it is green, we are fine. If it is red, send me a message and I will call you. That is all. Thank you, and see you at ten.",
+   "start": 0.5,
+   "end": 37.37
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "track": "LL.06",
+ "file": "ll06_escalating_the_incident.mp3",
+ "lines": [
+  {
+   "speaker": "Priya",
+   "text": "Adrian, I'm escalating. Payments are failing for about five percent of users, and it's climbing.",
+   "start": 0.5,
+   "end": 8.77
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Okay. When did it start, and what have you tried?",
+   "start": 9.47,
+   "end": 13.6
+  },
+  {
+   "speaker": "Priya",
+   "text": "Started twenty minutes ago, right after Kai's config change. I rolled the config back, but the errors didn't stop.",
+   "start": 14.3,
+   "end": 24.1
+  },
+  {
+   "speaker": "Adrian",
+   "text": "So the rollback didn't fix it. That means the config wasn't the real cause.",
+   "start": 24.8,
+   "end": 29.81
+  },
+  {
+   "speaker": "Priya",
+   "text": "That's what I think too. It looks like the payment provider is timing out on their side.",
+   "start": 30.51,
+   "end": 37.62
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Meridian? Have we opened a ticket with them?",
+   "start": 38.32,
+   "end": 41.48
+  },
+  {
+   "speaker": "Priya",
+   "text": "Not yet — that's why I'm calling. I need you to contact their on-call while I keep digging here.",
+   "start": 42.18,
+   "end": 50.21
+  },
+  {
+   "speaker": "Adrian",
+   "text": "On it. I'll open a Sev-2 with Meridian and get their engineer on a call. What do you need from me after that?",
+   "start": 50.91,
+   "end": 57.46
+  },
+  {
+   "speaker": "Priya",
+   "text": "Tell the client team it's degraded, not down — some payments still go through. And we may need Kai online.",
+   "start": 58.16,
+   "end": 68.38
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Understood. I'll wake Kai and post a status update. You stay on the metrics.",
+   "start": 69.08,
+   "end": 74.0
+  },
+  {
+   "speaker": "Priya",
+   "text": "Will do. If it hits ten percent, I'll declare it a Sev-1 and pull in the war room.",
+   "start": 74.7,
+   "end": 82.08
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Good call. Keep me on the line — I want to know the moment it turns.",
+   "start": 82.78,
+   "end": 87.1
+  }
+ ]
+}

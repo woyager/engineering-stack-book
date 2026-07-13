@@ -1,0 +1,96 @@
+{
+ "track": "LL.05",
+ "file": "ll05_planning_the_release.mp3",
+ "lines": [
+  {
+   "speaker": "Adrian",
+   "text": "Right, let's plan the release. Sofia, product wants this out Friday — is that firm?",
+   "start": 0.5,
+   "end": 5.98
+  },
+  {
+   "speaker": "Sofia",
+   "text": "Yes, Friday. The client demo is Monday, so it has to be live and stable before the weekend.",
+   "start": 6.68,
+   "end": 13.65
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Understood. Priya, how risky is it from an SRE point of view?",
+   "start": 14.35,
+   "end": 18.8
+  },
+  {
+   "speaker": "Priya",
+   "text": "Medium. It touches the payment path, so if it breaks, it breaks something that earns money.",
+   "start": 19.5,
+   "end": 28.05
+  },
+  {
+   "speaker": "Adrian",
+   "text": "So we don't ship on Friday afternoon and then all go home.",
+   "start": 28.75,
+   "end": 32.74
+  },
+  {
+   "speaker": "Priya",
+   "text": "Exactly. I'd rather ship Friday morning, watch it for a few hours, and keep someone on call.",
+   "start": 33.44,
+   "end": 41.52
+  },
+  {
+   "speaker": "Kai",
+   "text": "The platform side is ready. I can do a staged rollout — ten percent of traffic first, then the rest.",
+   "start": 42.22,
+   "end": 51.98
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Good. Sofia, does a staged rollout still count as «live» for your demo?",
+   "start": 52.68,
+   "end": 58.39
+  },
+  {
+   "speaker": "Sofia",
+   "text": "As long as it's fully live by Friday evening, yes. The demo is Monday, we have room.",
+   "start": 59.09,
+   "end": 65.82
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Then here's the plan: Friday morning, staged rollout at ten percent, Priya watches the metrics.",
+   "start": 66.52,
+   "end": 73.12
+  },
+  {
+   "speaker": "Priya",
+   "text": "And if error rates rise, we roll back immediately — no debate, we just roll back.",
+   "start": 73.82,
+   "end": 81.66
+  },
+  {
+   "speaker": "Kai",
+   "text": "Agreed. Rollback is one command, I've tested it twice this week.",
+   "start": 82.36,
+   "end": 88.87
+  },
+  {
+   "speaker": "Adrian",
+   "text": "Perfect. Who's on call over the weekend, just in case?",
+   "start": 89.57,
+   "end": 93.0
+  },
+  {
+   "speaker": "Priya",
+   "text": "I'll take Saturday. Kai, can you take Sunday?",
+   "start": 93.7,
+   "end": 97.65
+  },
+  {
+   "speaker": "Kai",
+   "text": "Sunday's fine. Let's lock it in.",
+   "start": 98.35,
+   "end": 101.14
+  }
+ ]
+}
